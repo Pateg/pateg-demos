@@ -1,0 +1,3 @@
+document.addEventListener("DOMContentLoaded",()=>{const t=document.querySelector(".nav-toggle"),n=document.querySelector(".nav-links");if(t&&n){t.onclick=()=>{const o=n.classList.toggle("open");t.setAttribute("aria-expanded",String(o))};n.querySelectorAll("a").forEach(a=>a.onclick=()=>n.classList.remove("open"))}const b=document.body.dataset.business||"business";document.querySelectorAll("[data-whatsapp]").forEach(a=>a.href="https://wa.me/2347026889752?text="+encodeURIComponent("Hello Patrick, I saw the "+b+" website demo and I would like a website for my business."));document.querySelectorAll("[data-year]").forEach(e=>e.textContent=new Date().getFullYear())});
+
+
